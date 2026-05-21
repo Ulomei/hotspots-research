@@ -1,0 +1,17 @@
+project,faulty,non_faulty,total,elapsed_s
+PySnooper,13,40,53,14.3
+ansible,33,132,165,824.1
+black,86,344,430,113.8
+cookiecutter,10,40,50,11.1
+fastapi,49,196,245,63.2
+httpie,8,32,40,9.0
+keras,109,436,545,229.0
+luigi,50,200,250,109.4
+matplotlib,54,216,270,370.6
+pandas,562,2248,2810,4645.5
+sanic,6,24,30,16.3
+scrapy,91,364,455,239.1
+thefuck,59,236,295,97.5
+tornado,23,92,115,78.2
+tqdm,15,56,71,21.5
+youtube-dl,78,312,390,400.1
